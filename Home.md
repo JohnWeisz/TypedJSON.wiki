@@ -35,6 +35,13 @@ Converts a JavaScript Object Notation (JSON) string into an instance of the prov
 
 An instance of the provided class, initialized using the supplied JSON.
 
+### SerializerSettings
+
+Settings object to configure serialization and deserialization:
+
+ - typeHinting: specifies the syntax of type-hints when polymorphism is involved
+ - maxObjects: maximum number of objects allowed when parsing a JSON string *(default: no limit)*
+
 ## JsonObject
 
 Use on a class to make it deserializable into the correct type. When an instance of a class with this decorator is serialized with
