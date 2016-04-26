@@ -6,7 +6,7 @@ An augmented version of the built-in `JSON` object to handle parsing and seriali
 TypedJSON.stringify(value [, options]);
 ```
 
-Serializes an object. If `value` is decorated with @JsonObject or at least one of its properties is decorated with @JsonMember, TypedJSON will engage the custom serialization process, regardless of whether `options` have been specified.
+Serializes an object. If `value` is decorated with @JsonObject or at least one of its properties are decorated with @JsonMember, TypedJSON will engage the custom serialization process, regardless of whether `options` have been specified or not.
 
 **Parameters**
 
