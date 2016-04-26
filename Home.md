@@ -37,7 +37,7 @@ An instance of the provided class, initialized using the supplied JSON.
 
 ### SerializerSettings
 
-Settings object to configure serialization and deserialization:
+Settings object to configure serialization and deserialization.
 
  - typeHinting: specifies the syntax of type-hints when polymorphism is involved
  - maxObjects: maximum number of objects allowed when parsing a JSON string *(default: no limit)*
