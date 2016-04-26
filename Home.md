@@ -37,7 +37,7 @@ An instance of the provided class, initialized using the supplied JSON.
 
 ## JsonObject
 
-Use on a class to make it deserializable into the correct type. When an instance of a class with this decorator is serialized using
+Use on a class to make it deserializable into the correct type. When an instance of a class with this decorator is serialized with
 TypedJSON, only properties marked with @JsonMember will be considered.
 
  > Note: when inheritance is involved, a @JsonObject will inherit members and known types from the @JsonObject on the base type.
