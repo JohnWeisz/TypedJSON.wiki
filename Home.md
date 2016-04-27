@@ -8,14 +8,14 @@ TypedJSON.stringify(value [, options]);
 
 Serializes an object. If `value` is decorated with @JsonObject or at least one of its properties are decorated with @JsonMember, TypedJSON will engage the custom serialization process, regardless of whether `options` have been specified or not.
 
-**Parameters**
+Parameters:
 
  - value: the object to serialize
  - options: serializer settings
 
-**Return value**
+Return value:
 
-A JSON string.
+ - A JSON string.
 
 -----
 
@@ -25,15 +25,15 @@ TypedJSON.parse(json, Type [, options]);
 
 Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must either contain a parameterless constructor, or ship an initializer function through @JsonObject.
 
-**Arguments**
+Arguments:
 
  - json: a valid JSON string
  - type: a class from which an instance is created using the provided JSON string
  - options: serializer settings
 
-**Return value**
+Return value:
 
-An instance of the provided class, initialized using the supplied JSON.
+ - An instance of the provided class, initialized using the supplied JSON.
 
 ### SerializerSettings
 
