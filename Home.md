@@ -65,8 +65,6 @@ JsonObject has 3 overloads:
 
 Use on properties of a class marked with @JsonObject to mark which properties are serializable.
 
- > Note: adding a @JsonMember to a property of a non-abstract class will also implicitly add @JsonObject to that class.
-
 JsonMember has 3 overloads:
 
 ```typescript
