@@ -8,16 +8,12 @@ An augmented version of the built-in `JSON` object to handle parsing and seriali
 TypedJSON.stringify(value [, options]);
 ```
 
-Serializes an object. If `value` is decorated with @JsonObject or at least one of its properties are decorated with @JsonMember, TypedJSON will engage the custom serialization process, regardless of whether `options` have been specified or not.
-
-Parameters:
-
  - value: the object to serialize
  - options: serializer settings
 
-Return value:
+Serializes an object. If `value` is decorated with @JsonObject or at least one of its properties are decorated with @JsonMember, TypedJSON will engage the custom serialization process, regardless of whether `options` have been specified or not.
 
- - A JSON string.
+Returns a JSON string.
 
 -----
 
@@ -25,17 +21,13 @@ Return value:
 TypedJSON.parse(json, Type [, options]);
 ```
 
-Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must either contain a parameterless constructor, or ship an initializer function through @JsonObject.
-
-Arguments:
-
  - json: a valid JSON string
  - type: a class from which an instance is created using the provided JSON string
  - options: serializer settings
 
-Return value:
+Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must either contain a parameterless constructor, or ship an initializer function through @JsonObject.
 
- - An instance of the provided class, initialized using the supplied JSON.
+Returns an instance of the provided class, initialized using the supplied JSON.
 
 -----
 
