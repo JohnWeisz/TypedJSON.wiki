@@ -23,7 +23,7 @@ A JSON string.
 TypedJSON.parse(json, Type [, options]);
 ```
 
-Converts a JavaScript Object Notation (JSON) string into an instance of the provided class.
+Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must either contain a parameterless constructor, or ship an initializer function through @JsonObject.
 
 **Arguments**
 
