@@ -85,7 +85,7 @@ JsonMember has 3 overloads:
  - type: member type
    - **required unless [reflect-metadata](https://github.com/rbuckton/ReflectDecorators) is installed**
  - elementType: when the json member is an array, sets the type of array elements
-   - **always required for arrays**
+   - **required for arrays**
  - isRequired: when set, the member must be present when deserializing *(default: false)*
  - order: sets serialization and deserialization order (ordered members come first, then the rest in alphabetical order)
  - emitDefaultValue: when set, a default value is emitted when an unitialized member is serialized *(default: false)*
