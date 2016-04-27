@@ -37,6 +37,8 @@ Return value:
 
  - An instance of the provided class, initialized using the supplied JSON.
 
+-----
+
 ### SerializerSettings
 
 Settings object to configure serialization and deserialization.
