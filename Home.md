@@ -1,6 +1,8 @@
 ## TypedJSON
 
-An augmented version of the built-in `JSON` object to handle parsing and serialization of objects marked with `@JsonObject`. Functionally a superset, newly introduced overloads are:
+An augmented version of the built-in `JSON` object to handle parsing and serialization of objects marked with `@JsonObject`. Functionally a superset, the newly introduced overloads are:
+
+-----
 
 ```typescript
 TypedJSON.stringify(value [, options]);
