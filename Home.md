@@ -50,6 +50,7 @@ JsonObject has 2 overloads when used as a decorator:
  - name: name of the object as it appears in the serialized JSON
  - initializer: custom deserializer function transforming a JSON object to an instace
  - knownTypes: array of known types to recognize when encountering type-hints
+   - type and elementType (if any) of each JsonMember property are automatically added
  - serializer: custom serializer function transforming an instace to a JSON object
 
 ## JsonMember
