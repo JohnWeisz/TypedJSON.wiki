@@ -47,10 +47,10 @@ JsonObject has 2 overloads when used as a decorator:
 
 **Options**
 
- - name: name of the object as it appears in the serialized JSON
  - initializer: custom deserializer function transforming a JSON object to an instace
  - knownTypes: array of known types to recognize when encountering type-hints
    - type and elementType (if any) of each JsonMember marked property are automatically added
+ - name: name of the object as it appears in the serialized JSON
  - serializer: custom serializer function transforming an instace to a JSON object
 
 ## JsonMember
@@ -66,12 +66,12 @@ JsonMember has 2 overloads when used as a decorator:
 
 **Options**
 
- - name: member name as it appears in the serialized JSON *(default: value of property key)*
- - type: member type
-   - **required unless [reflect-metadata](https://github.com/rbuckton/ReflectDecorators) is installed**
  - elementType: when the json member is an array, sets the type of array elements
-   - **required for arrays**
- - isRequired: when set, the member must be present when deserializing *(default: false)*
- - order: sets serialization and deserialization order (ordered members come first, then the rest in alphabetical order)
+   - required for arrays
+ - type: member type
+   - required unless [reflect-metadata](https://github.com/rbuckton/ReflectDecorators) is installed
  - emitDefaultValue: when set, a default value is emitted when an unitialized member is serialized *(default: false)*
+ - isRequired: when set, the member must be present when deserializing *(default: false)*
+ - name: member name as it appears in the serialized JSON *(default: value of property key)*
+ - order: sets serialization and deserialization order (ordered members come first, then the rest in alphabetical order)
  - refersAbstractType: when set, type-hint is mandatory when deserializing; set for properties with interface or abstract types/element-types *(default: false)*
