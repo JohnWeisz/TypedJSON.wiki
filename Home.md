@@ -13,7 +13,7 @@ TypedJSON.config(options);
 Configures TypedJSON, provided values are assigned to already existing values. The `options` object accepts the following keys:
 
  - enableTypeHints: when set, enable emitting and recognizing type-hints *(default is true)*
- - maxObjects: maximum number of objects allowed when parsing a JSON string *(default: no limit)*
+ - maxObjects: maximum number of objects allowed when deserializing JSON *(default: no limit)*
  - replacer: a function that transforms the JSON after serializing; called recursively for every object
  - reviver: a function that transforms the JSON before deserializing; called recursively for every object
  - typeHintPropertyKey: property key to recognize as type-hints *(default is "__type")*
