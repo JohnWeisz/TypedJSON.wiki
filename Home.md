@@ -2,7 +2,7 @@
 
 ## TypedJSON
 
-An augmented version of the built-in `JSON` object to handle parsing and serialization of objects marked with `@JsonObject`. Functionally a superset, the newly introduced overloads are:
+An augmented version of the built-in `JSON` object to handle parsing and serialization of objects marked with `@JsonObject`. Functionally a superset, the newly introduced methods and overloads are:
 
 -----
 
