@@ -9,7 +9,14 @@ An augmented version of the built-in `JSON` object to handle parsing and seriali
 ```typescript
 TypedJSON.config(options);
 ```
- - options: configuration options
+
+Configures TypedJSON, provided values are assigned to already existing values. The `options` object accepts the following keys:
+
+ - enableTypeHints: when set, enable emitting and recognizing type-hints *(default is true)*
+ - maxObjects: maximum number of objects allowed when parsing a JSON string *(default: no limit)*
+ - replacer: a function that transforms the JSON after serializing; called recursively for every object
+ - reviver: a function that transforms the JSON before deserializing; called recursively for every object
+ - typeHintPropertyKey: property key to recognize as type-hints *(default is "__type")*
 
 -----
 
@@ -18,27 +25,18 @@ TypedJSON.parse(json, Type);
 ```
 
  - json: a valid JSON string
- - type: a class from which an instance is created using the provided JSON string
+ - Type: a class from which an instance is created using the provided JSON string
 
 Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must either contain a parameterless constructor, or ship an initializer function through @JsonObject.
 
 Returns an instance of the provided class, initialized using the supplied JSON.
-
------
-
-### SerializerSettings
-
-Settings object to configure serialization and deserialization.
-
- - typeHinting: specifies the syntax of type-hints when polymorphism is involved
- - maxObjects: maximum number of objects allowed when parsing a JSON string *(default: no limit)*
 
 ## JsonObject
 
 Use on a class to make it deserializable into the correct type. When an instance of a class with this decorator is serialized with
 TypedJSON, only properties marked with @JsonMember will be considered.
 
- > Note: when inheritance is involved, a @JsonObject will inherit members and known types from the @JsonObject on the base type.
+ > NOTE&nbsp;&nbsp;&nbsp;&nbsp;when inheritance is involved, a @JsonObject on a derived type will inherit members and known types from base @JsonObject.
 
 JsonObject has 2 overloads when used as a decorator:
 
@@ -58,7 +56,7 @@ JsonObject has 2 overloads when used as a decorator:
 
 Use on properties of a @JsonObject class to mark which properties are serializable.
 
-JsonMember has 2 overloads:
+JsonMember has 2 overloads when used as a decorator:
 
 ```typescript
 @JsonMember
