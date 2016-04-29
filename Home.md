@@ -66,10 +66,10 @@ JsonMember has 2 overloads when used as a decorator:
 
 **Options**
 
- - elementType: when the json member is an array, sets the type of array elements
-   - required for arrays
  - type: member type
    - required unless [reflect-metadata](https://github.com/rbuckton/ReflectDecorators) is installed
+ - elementType: when the json member is an array, sets the type of array elements
+   - required for arrays
  - emitDefaultValue: when set, a default value is emitted when an unitialized member is serialized *(default: false)*
  - isRequired: when set, the member must be present when deserializing *(default: false)*
  - name: member name as it appears in the serialized JSON *(default: value of property key)*
