@@ -27,9 +27,9 @@ TypedJSON.parse(json, Type);
  - json: a valid JSON string
  - Type: a class from which an instance is created using the provided JSON string
 
-Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must either contain a parameterless constructor, or ship an initializer function through @JsonObject.
+Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must contain a parameterless constructor.
 
-Returns an instance of the provided class, initialized using the supplied JSON.
+Returns an instance of the provided class.
 
 ## JsonObject
 
