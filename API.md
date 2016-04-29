@@ -1,4 +1,4 @@
-*v0.1.1*
+*v0.1.2*
 
 ## TypedJSON
 
@@ -7,25 +7,18 @@ An augmented version of the built-in `JSON` object to handle parsing and seriali
 -----
 
 ```typescript
-TypedJSON.stringify(value [, options]);
+TypedJSON.config(options);
 ```
-
- - value: the object to serialize
- - options: serializer settings
-
-Serializes an object. If `value` is decorated with @JsonObject or at least one of its properties are decorated with @JsonMember, TypedJSON will engage the custom serialization process, regardless of whether `options` have been specified or not.
-
-Returns a JSON string.
+ - options: configuration options
 
 -----
 
 ```typescript
-TypedJSON.parse(json, Type [, options]);
+TypedJSON.parse(json, Type);
 ```
 
  - json: a valid JSON string
  - type: a class from which an instance is created using the provided JSON string
- - options: serializer settings
 
 Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must either contain a parameterless constructor, or ship an initializer function through @JsonObject.
 
@@ -47,32 +40,29 @@ TypedJSON, only properties marked with @JsonMember will be considered.
 
  > Note: when inheritance is involved, a @JsonObject will inherit members and known types from the @JsonObject on the base type.
 
-JsonObject has 3 overloads:
+JsonObject has 2 overloads when used as a decorator:
 
 ```typescript
 @JsonObject
-@JsonObject()
-@JsonObject(options)
+@JsonObject([options])
 ```
 
 **Options**
 
  - name: name of the object as it appears in the serialized JSON
- - initializer: a custom initializer function
-   - **required for classes with a parameterized constructor**
- - knownTypes: types that are recognized with polymorphism
- - serializer: a custom serializer function
+ - initializer: custom deserializer function transforming a JSON object to an instace
+ - knownTypes: array of known types to recognize when encountering type-hints
+ - serializer: custom serializer function transforming an instace to a JSON object
 
 ## JsonMember
 
-Use on properties of a class marked with @JsonObject to mark which properties are serializable.
+Use on properties of a @JsonObject class to mark which properties are serializable.
 
-JsonMember has 3 overloads:
+JsonMember has 2 overloads:
 
 ```typescript
 @JsonMember
-@JsonMember()
-@JsonMember(options)
+@JsonMember([options])
 ```
 
 **Options**
@@ -85,3 +75,4 @@ JsonMember has 3 overloads:
  - isRequired: when set, the member must be present when deserializing *(default: false)*
  - order: sets serialization and deserialization order (ordered members come first, then the rest in alphabetical order)
  - emitDefaultValue: when set, a default value is emitted when an unitialized member is serialized *(default: false)*
+ - refersAbstractType: when set, type-hint is mandatory when deserializing; set for properties with interface or abstract types/element-types *(default: false)*
