@@ -6,7 +6,7 @@
 
 ## TypedJSON
 
-An augmented version of the built-in `JSON` object to handle parsing and serialization of objects marked with `@JsonObject`. Functionally a superset, the newly introduced methods (and overloads) are:
+An augmented version of the built-in `JSON` object to handle serialization and deserialization of objects marked with [@JsonObject](#jsonobject). Functionally a superset, the newly introduced methods and overloads are:
 
 ### TypedJSON.config
 
@@ -43,8 +43,7 @@ Returns an instance of the provided class.
 
 ## JsonObject
 
-Use on a class to make it deserializable into the correct type. When an instance of a class with this decorator is serialized with
-TypedJSON, only properties marked with @JsonMember will be considered.
+Use on a class to make it deserializable into the correct type. When an instance of a class with this decorator is serialized with TypedJSON, only properties marked with [@JsonMember](#jsonmember) will be considered.
 
  > **NOTE:** a @JsonObject on a derived type will inherit members and known types from base @JsonObject.
 
@@ -62,13 +61,13 @@ JsonObject has 2 overloads when used as a decorator:
 | name | string | name of the object as it appears in the serialized JSON |
 | serializer | function | custom serializer function transforming an instace to a JSON object |
 
- > **Note:** 'knownTypes' already includes types of properties marked with JsonMember.
+ > **Note:** 'knownTypes' already includes types of properties marked with [@JsonMember](#jsonmember).
 
 ## JsonMember
 
-Use on properties of a @JsonObject class to mark which properties are serializable.
+Use on properties of a [@JsonObject](#jsonobject) class to mark them for serialization.
 
-JsonMember has 2 overloads when used as a decorator:
+@JsonMember has 2 overloads when used as a decorator:
 
 ```typescript
 @JsonMember
