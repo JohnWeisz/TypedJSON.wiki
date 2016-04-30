@@ -1,8 +1,8 @@
 *v0.1.2*
 
  - [TypedJSON](#typedjson)
- - [JsonObject](#jsonobject)
- - [JsonMember](#jsonmember)
+ - [@JsonObject](#jsonobject)
+ - [@JsonMember](#jsonmember)
 
 ## TypedJSON
 
