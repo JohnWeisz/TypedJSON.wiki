@@ -67,7 +67,7 @@ JsonObject has 2 overloads when used as a decorator:
 
 ## @JsonMember
 
-Use on properties of a [@JsonObject](#jsonobject) class to mark them for serialization.
+Property decorator to use on properties of a [@JsonObject](#jsonobject) class to mark them for serialization.
 
 @JsonMember has 2 overloads when used as a decorator:
 
