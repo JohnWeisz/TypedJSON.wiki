@@ -1,6 +1,8 @@
 *v0.1.2*
 
  - [TypedJSON](#typedjson)
+   - [TypedJSON.config](#typedjsonconfig)
+   - [TypedJSON.parse](#typedjsonparse)
  - [@JsonObject](#jsonobject)
  - [@JsonMember](#jsonmember)
 
@@ -41,7 +43,7 @@ TypedJSON.parse(json, Type);
 
 Returns an instance of the provided class.
 
-## JsonObject
+## @JsonObject
 
 Use on a class to make it deserializable into the correct type. When an instance of a class with this decorator is serialized with TypedJSON, only properties marked with [@JsonMember](#jsonmember) will be considered.
 
@@ -63,7 +65,7 @@ JsonObject has 2 overloads when used as a decorator:
 
  > **Note:** 'knownTypes' already includes types of properties marked with [@JsonMember](#jsonmember).
 
-## JsonMember
+## @JsonMember
 
 Use on properties of a [@JsonObject](#jsonobject) class to mark them for serialization.
 
