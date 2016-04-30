@@ -43,6 +43,8 @@ TypedJSON.parse(json, Type);
 
 Returns an instance of the provided class.
 
+&nbsp;
+
 ## @JsonObject
 
 Class decorator that can be used on a class to make JSON deserializable into the correct type. When an instance of a class with this decorator is serialized with TypedJSON, only properties marked with [@JsonMember](#jsonmember) will be considered.
@@ -64,6 +66,8 @@ JsonObject has 2 overloads when used as a decorator:
 | serializer | function | custom serializer function transforming an instace to a JSON object |
 
  > **Note:** 'knownTypes' already includes types of properties marked with [@JsonMember](#jsonmember).
+
+&nbsp;
 
 ## @JsonMember
 
