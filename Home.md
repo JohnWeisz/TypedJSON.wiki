@@ -39,7 +39,7 @@ TypedJSON.parse(json, Type);
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | json | string | a valid JSON string |
-| Type | newable | a class passed as a value, from which an instance is created using the provided JSON string; must contain a parameterless constructor |
+| Type | newable | a class passed as value, from which an instance is created; must contain a parameterless constructor |
 
 Returns an instance of the provided class.
 
