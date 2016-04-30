@@ -18,13 +18,13 @@ Configures TypedJSON, provided values are assigned to already existing values. S
 TypedJSON.config(options);
 ```
 
-| Option | Type | Description |
-|--------|------|-------------|
-| enableTypeHints | boolean | when set, enable emitting and recognizing type-hints *(default is true)* |
-| maxObjects | number | maximum number of objects allowed when deserializing JSON *(default: no limit)* |
-| replacer | function | a function that transforms the JSON after serializing; called recursively for every object |
-| reviver | function | a function that transforms the JSON before deserializing; called recursively for every object |
-| typeHintPropertyKey | string | property key to recognize as type-hints *(default is "__type")* |
+| Option | Type | Default | Description |
+|--------|------|---------|-------------|
+| enableTypeHints | boolean | true | when set, enable emitting and recognizing type-hints |
+| maxObjects | number | - | maximum number of objects allowed when deserializing JSON |
+| replacer | function | - | a function that transforms the JSON after serializing; called recursively for every object |
+| reviver | function | - | a function that transforms the JSON before deserializing; called recursively for every object |
+| typeHintPropertyKey | string | __type | property key to recognize as type-hints |
 
 -----
 
@@ -58,7 +58,7 @@ JsonObject has 2 overloads when used as a decorator:
 
 | Option | Type | Description |
 |--------|------|-------------|
-| initializer | function` | custom deserializer function transforming a JSON object to an instace |
+| initializer | function | custom deserializer function transforming a JSON object to an instace |
 | knownTypes | Array | array of known types to recognize when encountering type-hints |
 | name | string | name of the object as it appears in the serialized JSON |
 | serializer | function | custom serializer function transforming an instace to a JSON object |
