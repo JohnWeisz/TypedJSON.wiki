@@ -1,1 +1,1 @@
-<em>In the process of being standardized into presentable form...</em>
+<em>In the process of being standardized into presentable form.</em>
