@@ -90,5 +90,5 @@ Property decorator to use on properties of a [@JsonObject](#jsonobject) class to
 | order | number | - | sets serialization and deserialization order |
 | refersAbstractType | boolean | false | when set, type-hint is mandatory when deserializing |
 
- - \*required unless [reflect-metadata](https://github.com/rbuckton/ReflectDecorators) is installed
+ - \*required unless [ReflectDecorators](https://github.com/rbuckton/ReflectDecorators) is used
  - \*\*required for arrays
