@@ -49,7 +49,7 @@ Returns an instance of the provided class.
 
 Class decorator that can be used on a class to make JSON deserializable into the correct type. When an instance of a class with this decorator is serialized with TypedJSON, only properties marked with [@JsonMember](#jsonmember) will be considered.
 
- > **NOTE:** a @JsonObject on a derived type will inherit members and known types from base @JsonObject.
+ > **NOTE:** a @JsonObject on a derived type will inherit @JsonMembers and known types from base class.
 
 JsonObject has 2 overloads when used as a decorator:
 
