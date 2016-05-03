@@ -82,7 +82,7 @@ Property decorator to use on properties of a [@JsonObject](#jsonobject) class to
 
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
-| *type | Function | - | member type |
+| *type | Function | - | constructor function reference of the property |
 | **elementType | Function | - | when the property is an array, sets the type of array elements |
 | emitDefaultValue | boolean | false | when set, a default value is emitted when an unitialized member is serialized |
 | isRequired | boolean | false | when set, the member must be present when deserializing |
