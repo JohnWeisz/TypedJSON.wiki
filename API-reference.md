@@ -3,6 +3,7 @@
  - [TypedJSON](#typedjson)
    - [TypedJSON.config](#typedjsonconfig)
    - [TypedJSON.parse](#typedjsonparse)
+   - [TypedJSON.stringify](#typedjsonparse)
  - [@JsonObject](#jsonobject)
  - [@JsonMember](#jsonmember)
 
@@ -33,15 +34,34 @@ TypedJSON.config(options);
 Converts a JavaScript Object Notation (JSON) string into an instance of the provided class. The provided class must contain a parameterless constructor. Syntax:
 
 ```typescript
-TypedJSON.parse(json, Type);
+TypedJSON.parse(json, Type, [options]);
 ```
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | json | string | a valid JSON string |
 | Type | newable | a class passed as value, from which an instance is created; must contain a parameterless constructor |
+| options | object | an options object, see [TypedJSON.config](#typedjsonconfig) |
 
 Returns an instance of the provided class.
+
+-----
+
+### TypedJSON.stringify
+
+Converts a JavaScript value to a JavaScript Object Notation (JSON) string, with an optional 'options' argument. Syntax:
+
+```typescript
+TypedJSON.stringify(value, [options]);
+```
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| value | any | a JavaScript value, usually an object or array, to be converted |
+| options | object | an options object, see [TypedJSON.config](#typedjsonconfig) |
+
+Returns the JSON string.
+
 
 &nbsp;
 
