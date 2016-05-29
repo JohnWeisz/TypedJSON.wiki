@@ -67,9 +67,9 @@ Returns the JSON string.
 
 ## @JsonObject
 
-Class decorator that can be used on a class to make JSON deserializable into the correct type. When an instance of a class with this decorator is serialized with TypedJSON, only properties marked with [@JsonMember](#jsonmember) will be considered.
+Class decorator that can be used on a class to make it serializable from and deserializable to the correct type. When an instance of a class with this decorator is serialized with TypedJSON, only properties marked with [@JsonMember](#jsonmember) will be considered.
 
- > **Note:** a @JsonObject on a derived type will inherit @JsonMembers and known types from base class.
+ > **Note:** using @JsonObject on a derived class will inherit every @JsonMember and known type from the base class.
 
 JsonObject has 2 overloads when used as a decorator:
 
@@ -91,7 +91,7 @@ JsonObject has 2 overloads when used as a decorator:
 
 ## @JsonMember
 
-Property decorator to use on properties of a [@JsonObject](#jsonobject) class to mark them for serialization.
+Property decorator which can be used on properties of a class decorated with [@JsonObject](#jsonobject), to mark which properties should be serialized and deserialized.
 
 @JsonMember has 2 overloads when used as a decorator:
 
