@@ -83,7 +83,7 @@ JsonObject has 2 overloads when used as a decorator:
 | initializer | function | custom deserializer function transforming a JSON object to an instance of the decorated class |
 | knownTypes | Array | array of known types to recognize when encountering type-hints |
 | name | string | name of the object as it appears in the serialized JSON |
-| serializer | function | custom serializer function transforming an instace to a JSON object |
+| serializer | function | custom serializer function transforming an instance of the decorated class to a JSON object |
 
  > **Note:** 'knownTypes' already includes types of properties marked with [@JsonMember](#jsonmember).
 
